@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stepstronaut support</title>
+<style>
+  :root { --sky:#101233; --ink:#f3f1ff; --soft:#b9b4e6; --line:#2c2f66; --sun:#ffc94d; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--sky); color:var(--ink);
+         font: 17px/1.6 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 .5rem; }
+  .lede { font-size: 1.15rem; color: var(--soft); margin: 0 0 2.5rem; }
+  h2 { font-size: 1.2rem; margin: 2.25rem 0 .75rem; color: var(--sun); }
+  details { border-top: 1px solid var(--line); padding: .85rem 0; }
+  details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: .5rem 0 0; }
+  .contact { border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.25rem; }
+  a { color: var(--sun); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+  footer { margin-top: 3rem; color: var(--soft); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Stepstronaut</h1>
+  <p class="lede">Walk to earn rocket fuel, then fly to a planet and build there. A free iPhone app for children aged about 5 to 10. No ads, no account, nothing leaves the phone.</p>
+
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email: <span id="support-email">ADD-SUPPORT-EMAIL</span></p>
+    <p>We read every message and usually reply within a few days.</p>
+  </div>
+
+  <h2>Questions</h2>
+  <details>
+    <summary>How does fuel work?</summary>
+    <p>Every 10 steps fill one fuel can. 10 cans fill a tank, and one tank flies one trip to the next planet. Steps beyond that go into a reserve for later trips. The rocket starts with one full tank.</p>
+  </details>
+  <details>
+    <summary>Steps are not counting</summary>
+    <p>Open the iPhone's Settings, then Privacy &amp; Security, then Motion &amp; Fitness, and turn on Stepstronaut. Steps still count while the phone is locked in a pocket; tap "I'm back!" when the walk ends.</p>
+  </details>
+  <details>
+    <summary>How do I change or turn off the play-time limit?</summary>
+    <p>On the Home screen tap Grown-ups, enter your PIN or answer the maths question, then open Play time. You can change the number of planets and minutes, or turn the limit off.</p>
+  </details>
+  <details>
+    <summary>I forgot the grown-up PIN</summary>
+    <p>Tap "Forgot PIN?", answer the maths question, then choose a new PIN. Deleting and reinstalling the app also clears the PIN, but it clears the sticker book and progress too.</p>
+  </details>
+  <details>
+    <summary>Does the app need the internet?</summary>
+    <p>No. Everything, including the voice and the 3D game, is built into the app. It works in airplane mode.</p>
+  </details>
+  <details>
+    <summary>Is my child's information collected?</summary>
+    <p>No. Read the <a href="privacy.html">privacy policy</a>.</p>
+  </details>
+
+  <footer>Stepstronaut is not affiliated with or endorsed by NASA. Facts in the app are checked against NASA's published data.</footer>
+</main>
+</body>
+</html>
